@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "name": "GitHub MCP Server",
+    "description": "GitHub's official MCP Server.",
+    "category": "Coding & Software Engineering",
+    "github_url": "https://github.com/github/github-mcp-server",
+    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fgithub%2Fgithub-mcp-server"
+  },
+  {
+    "name": "PDF",
+    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rota",
+    "category": "Writing & Content",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fanthropics%2Fskills%2Ftree%2Fmain%2Fskills%2Fpdf"
+  }
+]

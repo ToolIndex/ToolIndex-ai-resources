@@ -7,7 +7,7 @@
 
 [![Visit ToolIndex](https://img.shields.io/badge/Visit%20ToolIndex-black?style=for-the-badge)](https://toolindex.dev)
 
-![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--20-brightgreen?style=flat-square)
+![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--21-brightgreen?style=flat-square)
 </div>
 
 ---
@@ -35,4 +35,4 @@ Use this skill whenever the user wants to do anything with PDF files. This inclu
 
 ---
 
-<div align="center"><sub>Last synced: 2026-12-20 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
+<div align="center"><sub>Last synced: 2026-12-21 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>

@@ -1,212 +1,184 @@
 [
   {
-    "name": "Langfuse",
-    "description": "Open-source platform for tracing, evaluating and monitoring LLM apps and agents, with prompt management, cost tracking and OpenTelemetry support.",
-    "category": "AI Infrastructure & Operations",
-    "github_url": "https://github.com/langfuse/langfuse",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Flangfuse%2Flangfuse"
-  },
-  {
-    "name": "LiteLLM",
-    "description": "Self-hosted AI gateway that puts over 100 LLM providers behind one OpenAI-compatible API, with virtual keys, budgets, spend tracking and an admin UI.",
-    "category": "AI Infrastructure & Operations",
-    "github_url": "https://github.com/BerriAI/litellm",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FBerriAI%2Flitellm"
-  },
-  {
-    "name": "CrewAI",
-    "description": "Open-source Python framework for teams of AI agents: role-based Crews for autonomous collaboration and event-driven Flows for precise control.",
-    "category": "Agents & Automation",
-    "github_url": "https://github.com/crewAIInc/crewAI",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FcrewAIInc%2FcrewAI"
-  },
-  {
-    "name": "Dify",
-    "description": "Open-source platform for building AI workflows, agents, chatbots and RAG apps in a visual editor, self-hosted with Docker Compose or used in Dify Cloud.",
-    "category": "Agents & Automation",
-    "github_url": "https://github.com/langgenius/dify",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Flanggenius%2Fdify"
-  },
-  {
-    "name": "LangGraph",
-    "description": "Low-level framework from LangChain for long-running, stateful agents as graphs, with durable execution, memory and human-in-the-loop steps.",
-    "category": "Agents & Automation",
-    "github_url": "https://github.com/langchain-ai/langgraph",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Flangchain-ai%2Flanggraph"
-  },
-  {
-    "name": "Langflow",
-    "description": "Visual builder for AI agents and workflows with a Python core, a playground for testing, and every flow available as an API or MCP server.",
-    "category": "Agents & Automation",
-    "github_url": "https://github.com/langflow-ai/langflow",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Flangflow-ai%2Flangflow"
-  },
-  {
-    "name": "LobeHub",
-    "description": "Self-hostable workspace for AI agents, formerly LobeChat: chat with 40+ model providers, build agent teams, tasks, memory and MCP skills.",
-    "category": "Agents & Automation",
-    "github_url": "https://github.com/lobehub/lobehub",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Flobehub%2Flobehub"
-  },
-  {
-    "name": "Speaches",
-    "description": "OpenAI-compatible speech server for your own hardware: transcription and translation with faster-whisper, speech output with Kokoro and Piper, plus a realtime API.",
-    "category": "Audio & Speech",
-    "github_url": "https://github.com/speaches-ai/speaches",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fspeaches-ai%2Fspeaches"
-  },
-  {
-    "name": "Whisper",
-    "description": "OpenAI's open speech recognition model for transcription, translation into English and language detection, with six model sizes from tiny to large.",
-    "category": "Audio & Speech",
-    "github_url": "https://github.com/openai/whisper",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fopenai%2Fwhisper"
-  },
-  {
-    "name": "faster-whisper",
-    "description": "Reimplementation of OpenAI's Whisper on CTranslate2 that transcribes up to 4 times faster with less memory, with 8-bit quantization on CPU and GPU.",
-    "category": "Audio & Speech",
-    "github_url": "https://github.com/SYSTRAN/faster-whisper",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FSYSTRAN%2Ffaster-whisper"
-  },
-  {
     "name": "Aider",
     "description": "AI pair programming in the terminal: Aider edits files in your Git repository with cloud or local LLMs and commits each change with a clear message.",
-    "category": "Coding & Software Engineering",
+    "category": "Coding Agents",
     "github_url": "https://github.com/Aider-AI/aider",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FAider-AI%2Faider"
+    "website_url": null
   },
   {
     "name": "Cline",
     "description": "Open-source coding agent for VS Code, JetBrains, the terminal and the desktop that creates files, runs commands and uses MCP tools with your approval.",
-    "category": "Coding & Software Engineering",
+    "category": "Coding Agents",
     "github_url": "https://github.com/cline/cline",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fcline%2Fcline"
+    "website_url": null
   },
   {
     "name": "Continue",
     "description": "Open-source coding agent for VS Code, JetBrains and the terminal with your own models. Development has ended; 2.0.0 is the final release.",
-    "category": "Coding & Software Engineering",
+    "category": "Coding Agents",
     "github_url": "https://github.com/continuedev/continue",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fcontinuedev%2Fcontinue"
+    "website_url": null
   },
   {
     "name": "OpenHands",
     "description": "Self-hosted control center for coding agents: Agent Canvas runs OpenHands, Claude Code, Codex and other agents locally, in Docker or on a server.",
-    "category": "Coding & Software Engineering",
+    "category": "Coding Agents",
     "github_url": "https://github.com/OpenHands/OpenHands",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FOpenHands%2FOpenHands"
+    "website_url": null
   },
   {
-    "name": "Chroma",
-    "description": "Open-source vector database for AI apps with a four-function API: store documents, embed them automatically and query by similarity with metadata filters.",
-    "category": "Data, RAG & Knowledge",
-    "github_url": "https://github.com/chroma-core/chroma",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fchroma-core%2Fchroma"
+    "name": "CrewAI",
+    "description": "Open-source Python framework for teams of AI agents: role-based Crews for autonomous collaboration and event-driven Flows for precise control.",
+    "category": "For Developers",
+    "github_url": "https://github.com/crewAIInc/crewAI",
+    "website_url": null
   },
   {
     "name": "Docling",
     "description": "Open-source toolkit that turns PDFs, Office files, web pages, audio and more into clean Markdown, HTML or JSON for RAG and AI agents, running locally.",
-    "category": "Data, RAG & Knowledge",
+    "category": "For Developers",
     "github_url": "https://github.com/docling-project/docling",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fdocling-project%2Fdocling"
+    "website_url": null
   },
   {
-    "name": "Qdrant",
-    "description": "Fast open-source vector database written in Rust for semantic search, RAG and recommendations, with rich filtering, REST and gRPC APIs.",
-    "category": "Data, RAG & Knowledge",
-    "github_url": "https://github.com/qdrant/qdrant",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fqdrant%2Fqdrant"
-  },
-  {
-    "name": "RAGFlow",
-    "description": "Open-source RAG engine with deep document understanding, template-based chunking, agentic retrieval and grounded citations, self-hosted with Docker.",
-    "category": "Data, RAG & Knowledge",
-    "github_url": "https://github.com/infiniflow/ragflow",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Finfiniflow%2Fragflow"
-  },
-  {
-    "name": "ComfyUI",
-    "description": "Modular node-based engine for generating images, video, audio and 3D with open models on your own GPU, from Stable Diffusion and Flux to Wan.",
-    "category": "Image & Design",
-    "github_url": "https://github.com/Comfy-Org/ComfyUI",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FComfy-Org%2FComfyUI"
-  },
-  {
-    "name": "InvokeAI",
-    "description": "Open-source creative engine for images and video with a layered canvas, node workflows and model manager, running on your own GPU or in Docker.",
-    "category": "Image & Design",
-    "github_url": "https://github.com/invoke-ai/InvokeAI",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Finvoke-ai%2FInvokeAI"
+    "name": "LangGraph",
+    "description": "Low-level framework from LangChain for long-running, stateful agents as graphs, with durable execution, memory and human-in-the-loop steps.",
+    "category": "For Developers",
+    "github_url": "https://github.com/langchain-ai/langgraph",
+    "website_url": null
   },
   {
     "name": "MLX LM",
     "description": "Python package from Apple's MLX team for running, quantizing and fine-tuning large language models on Apple silicon Macs, with a CLI and local server.",
-    "category": "Models & Inference",
+    "category": "For Developers",
     "github_url": "https://github.com/ml-explore/mlx-lm",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fml-explore%2Fmlx-lm"
-  },
-  {
-    "name": "gpt-oss",
-    "description": "OpenAI's open-weight reasoning models gpt-oss-20b and gpt-oss-120b under Apache 2.0, for local use with Ollama, vLLM, LM Studio or Transformers.",
-    "category": "Models & Inference",
-    "github_url": "https://github.com/openai/gpt-oss",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fopenai%2Fgpt-oss"
-  },
-  {
-    "name": "llama.cpp",
-    "description": "Lightweight C/C++ engine for running GGUF language models on CPUs and GPUs, with a CLI, an OpenAI-compatible server and a built-in chat app.",
-    "category": "Models & Inference",
-    "github_url": "https://github.com/ggml-org/llama.cpp",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fggml-org%2Fllama.cpp"
-  },
-  {
-    "name": "vLLM",
-    "description": "Fast open-source engine for running large language models on your own GPUs, with an OpenAI-compatible API server and support for over 200 model architectures.",
-    "category": "Models & Inference",
-    "github_url": "https://github.com/vllm-project/vllm",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fvllm-project%2Fvllm"
-  },
-  {
-    "name": "Khoj",
-    "description": "Self-hosted AI second brain that chats with your notes, documents and the web using cloud or local models; now in maintenance mode.",
-    "category": "Productivity & Collaboration",
-    "github_url": "https://github.com/khoj-ai/khoj",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fkhoj-ai%2Fkhoj"
-  },
-  {
-    "name": "GPT Researcher",
-    "description": "Open deep research agent that plans questions, searches the web and your documents, and writes long, cited research reports with any LLM.",
-    "category": "Research & Search",
-    "github_url": "https://github.com/assafelovic/gpt-researcher",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fassafelovic%2Fgpt-researcher"
-  },
-  {
-    "name": "Vane",
-    "description": "Privacy-focused AI answering engine, formerly Perplexica: web search through a bundled SearXNG, answers with cited sources from local or cloud LLMs.",
-    "category": "Research & Search",
-    "github_url": "https://github.com/ItzCrazyKns/Vane",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FItzCrazyKns%2FVane"
+    "website_url": null
   },
   {
     "name": "Promptfoo",
     "description": "Open-source CLI and library for evaluating and red-teaming LLM apps: test prompts, compare models and scan agents for vulnerabilities locally.",
-    "category": "Security, Safety & Evaluation",
+    "category": "For Developers",
     "github_url": "https://github.com/promptfoo/promptfoo",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2Fpromptfoo%2Fpromptfoo"
+    "website_url": null
+  },
+  {
+    "name": "Whisper",
+    "description": "OpenAI's open speech recognition model for transcription, translation into English and language detection, with six model sizes from tiny to large.",
+    "category": "For Developers",
+    "github_url": "https://github.com/openai/whisper",
+    "website_url": null
+  },
+  {
+    "name": "faster-whisper",
+    "description": "Reimplementation of OpenAI's Whisper on CTranslate2 that transcribes up to 4 times faster with less memory, with 8-bit quantization on CPU and GPU.",
+    "category": "For Developers",
+    "github_url": "https://github.com/SYSTRAN/faster-whisper",
+    "website_url": null
   },
   {
     "name": "garak",
     "description": "NVIDIA's open-source LLM vulnerability scanner with 190+ probes for prompt injection, jailbreaks, data leakage, hallucination and toxic output.",
-    "category": "Security, Safety & Evaluation",
+    "category": "For Developers",
     "github_url": "https://github.com/NVIDIA/garak",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FNVIDIA%2Fgarak"
+    "website_url": null
   },
   {
-    "name": "LTX-2",
-    "description": "Lightricks' open audio-video foundation model and pipelines: generate video with synchronized sound from text, images or audio on your own GPU.",
-    "category": "Video & Animation",
-    "github_url": "https://github.com/Lightricks/LTX-2",
-    "website_url": "https://downgit.github.io/#/home?url=https%3A%2F%2Fgithub.com%2FLightricks%2FLTX-2"
+    "name": "Chrome DevTools MCP",
+    "description": "This MCP server connects AI assistants to Chrome DevTools to find errors, inspect network requests and measure how fast a page loads.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Context7",
+    "description": "Context7 gives coding assistants current documentation and code examples for libraries, so they rely less on outdated knowledge.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/upstash/context7",
+    "website_url": null
+  },
+  {
+    "name": "GitHub MCP Server",
+    "description": "The official GitHub MCP server lets AI assistants read repositories, manage issues and pull requests, and check failed workflow runs.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/github/github-mcp-server",
+    "website_url": null
+  },
+  {
+    "name": "Grafana MCP",
+    "description": "The official MCP server for Grafana lets AI assistants search dashboards, query metrics and logs, and look into alerts and incidents.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/grafana/mcp-grafana",
+    "website_url": null
+  },
+  {
+    "name": "Home Assistant MCP (Community)",
+    "description": "This community MCP server lets AI assistants control Home Assistant, build automations and dashboards, and find out why something does not work.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/homeassistant-ai/ha-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Home Assistant Model Context Protocol",
+    "description": "The built-in MCP server of Home Assistant gives AI apps such as Claude or ChatGPT access to the devices and tools you choose to share.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/mcp_server",
+    "website_url": null
+  },
+  {
+    "name": "Kubernetes MCP Server",
+    "description": "This MCP server lets AI assistants inspect and manage Kubernetes and OpenShift clusters without needing kubectl or Helm on your machine.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/containers/kubernetes-mcp-server",
+    "website_url": null
+  },
+  {
+    "name": "Playwright MCP",
+    "description": "This MCP server from Microsoft lets AI assistants open web pages, click, fill in forms and test websites in a real browser.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/microsoft/playwright-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Postgres MCP Pro",
+    "description": "Postgres MCP Pro lets AI assistants examine PostgreSQL databases, explain slow queries and suggest indexes, with an optional read-only mode.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/crystaldba/postgres-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Qdrant MCP",
+    "description": "The official MCP server for Qdrant gives AI assistants a searchable memory by storing notes and finding them again by their meaning.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/qdrant/mcp-server-qdrant",
+    "website_url": null
+  },
+  {
+    "name": "Serena",
+    "description": "Serena gives coding assistants the code understanding of an editor, so they find, change and rename functions precisely in large projects.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/oraios/serena",
+    "website_url": null
+  },
+  {
+    "name": "n8n-MCP (Community)",
+    "description": "This community MCP server helps AI assistants build, check and repair n8n workflows and brings its own documentation of the n8n nodes.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/czlonkowski/n8n-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Anthropic Skills",
+    "description": "This collection from Anthropic contains example skills that show Claude how to work with Office files, PDFs, designs and web apps.",
+    "category": "Skills & Plugins",
+    "github_url": "https://github.com/anthropics/skills",
+    "website_url": null
+  },
+  {
+    "name": "Superpowers",
+    "description": "Superpowers teaches coding assistants a fixed way of working, from planning and testing to reviewing the finished code.",
+    "category": "Skills & Plugins",
+    "github_url": "https://github.com/obra/superpowers",
+    "website_url": null
   }
 ]

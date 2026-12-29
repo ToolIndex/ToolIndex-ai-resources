@@ -84,10 +84,24 @@
     "website_url": null
   },
   {
+    "name": "Appwrite MCP",
+    "description": "The official MCP server for Appwrite lets AI assistants work with the databases, users, files and functions of your Appwrite project.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/appwrite/mcp",
+    "website_url": null
+  },
+  {
     "name": "Chrome DevTools MCP",
     "description": "This MCP server connects AI assistants to Chrome DevTools to find errors, inspect network requests and measure how fast a page loads.",
     "category": "MCP Servers",
     "github_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "website_url": null
+  },
+  {
+    "name": "Comfy MCP",
+    "description": "The official MCP server for ComfyUI lets AI assistants create images, run your workflows and manage the ComfyUI on your computer.",
+    "category": "MCP Servers",
+    "github_url": "https://github.com/Comfy-Org/comfy-mcp",
     "website_url": null
   },
   {
@@ -175,10 +189,24 @@
     "website_url": null
   },
   {
+    "name": "Langfuse Skills",
+    "description": "The official Langfuse skills show coding assistants how to add tracing, manage prompts and evaluate AI applications with Langfuse.",
+    "category": "Skills & Plugins",
+    "github_url": "https://github.com/langfuse/skills",
+    "website_url": null
+  },
+  {
     "name": "Superpowers",
     "description": "Superpowers teaches coding assistants a fixed way of working, from planning and testing to reviewing the finished code.",
     "category": "Skills & Plugins",
     "github_url": "https://github.com/obra/superpowers",
+    "website_url": null
+  },
+  {
+    "name": "n8n Skills",
+    "description": "The official n8n skills teach coding assistants how to build, check and repair n8n workflows, and connect them to your own instance.",
+    "category": "Skills & Plugins",
+    "github_url": "https://github.com/n8n-io/skills",
     "website_url": null
   }
 ]

@@ -3,11 +3,11 @@
 
 # ToolIndex — AI Resources
 
-**26 curated AI resources** (MCP servers, models, datasets, prompts), automatically synced nightly from [ToolIndex](https://toolindex.dev).
+**30 curated AI resources** (MCP servers, models, datasets, prompts), automatically synced nightly from [ToolIndex](https://toolindex.dev).
 
 [![Visit ToolIndex](https://img.shields.io/badge/Visit%20ToolIndex-black?style=for-the-badge)](https://toolindex.dev)
 
-![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--28-brightgreen?style=flat-square)
+![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--29-brightgreen?style=flat-square)
 </div>
 
 ---
@@ -16,8 +16,8 @@
 
 - [Coding Agents](#coding-agents) (4)
 - [For Developers](#for-developers) (8)
-- [MCP Servers](#mcp-servers) (12)
-- [Skills & Plugins](#skills-plugins) (2)
+- [MCP Servers](#mcp-servers) (14)
+- [Skills & Plugins](#skills-plugins) (4)
 
 ---
 
@@ -87,10 +87,20 @@ OpenAI's open speech recognition model for transcription, translation into Engli
 
 ## MCP Servers
 
+### Appwrite MCP ![stars](https://img.shields.io/github/stars/appwrite/mcp?style=flat-square&label=★&color=gold)
+
+The official MCP server for Appwrite lets AI assistants work with the databases, users, files and functions of your Appwrite project.  
+  [GitHub](https://github.com/appwrite/mcp)
+
 ### Chrome DevTools MCP ![stars](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp?style=flat-square&label=★&color=gold)
 
 This MCP server connects AI assistants to Chrome DevTools to find errors, inspect network requests and measure how fast a page loads.  
   [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+### Comfy MCP ![stars](https://img.shields.io/github/stars/Comfy-Org/comfy-mcp?style=flat-square&label=★&color=gold)
+
+The official MCP server for ComfyUI lets AI assistants create images, run your workflows and manage the ComfyUI on your computer.  
+  [GitHub](https://github.com/Comfy-Org/comfy-mcp)
 
 ### Context7 ![stars](https://img.shields.io/github/stars/upstash/context7?style=flat-square&label=★&color=gold)
 
@@ -154,6 +164,16 @@ Serena gives coding assistants the code understanding of an editor, so they find
 This collection from Anthropic contains example skills that show Claude how to work with Office files, PDFs, designs and web apps.  
   [GitHub](https://github.com/anthropics/skills)
 
+### Langfuse Skills ![stars](https://img.shields.io/github/stars/langfuse/skills?style=flat-square&label=★&color=gold)
+
+The official Langfuse skills show coding assistants how to add tracing, manage prompts and evaluate AI applications with Langfuse.  
+  [GitHub](https://github.com/langfuse/skills)
+
+### n8n Skills ![stars](https://img.shields.io/github/stars/n8n-io/skills?style=flat-square&label=★&color=gold)
+
+The official n8n skills teach coding assistants how to build, check and repair n8n workflows, and connect them to your own instance.  
+  [GitHub](https://github.com/n8n-io/skills)
+
 ### Superpowers ![stars](https://img.shields.io/github/stars/obra/superpowers?style=flat-square&label=★&color=gold)
 
 Superpowers teaches coding assistants a fixed way of working, from planning and testing to reviewing the finished code.  
@@ -161,4 +181,4 @@ Superpowers teaches coding assistants a fixed way of working, from planning and 
 
 ---
 
-<div align="center"><sub>Last synced: 2026-12-28 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
+<div align="center"><sub>Last synced: 2026-12-29 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
